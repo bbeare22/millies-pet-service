@@ -51,9 +51,9 @@ export const SERVICES: ServiceItem[] = [
 
   // Sitting
   {
-    name: "Sitting (overnight, pet parent’s home)",
+    name: "Sitting (overnight)",
     description:
-      "Overnight sitting in your home. Additional pets $5.00 each.",
+      "Overnight sitting in your home or Millie's. Additional pets $5.00 each.",
     price: "$35.00 / night",
     duration: "Overnight",
   },
