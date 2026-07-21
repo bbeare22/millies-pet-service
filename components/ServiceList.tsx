@@ -14,9 +14,9 @@ export default function ServiceList() {
   );
 
   const sections = [
-    { title: "Dog Walks - Anytime after 6:00pm on Friday through Monday 9:00pm", data: walks },
-    { title: "Drop-ins - Anytime after 6:00pm on Friday through Monday 9:00pm", data: dropins },
-    { title: "Sitting (overnight) - Anytime after 6:00pm on Friday through Monday 11:59pm", data: sitting },
+    { title: "Dog Walks", data: walks },
+    { title: "Drop-ins", data: dropins },
+    { title: "Sitting", data: sitting },
     { title: "Add-ons", data: addons },
   ];
 
