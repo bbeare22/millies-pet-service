@@ -10,7 +10,7 @@ export default function ServiceList() {
     s.name.toLowerCase().includes("sitting")
   );
   const addons  = SERVICES.filter(
-    (s) => s.name === "Transport" || s.name.toLowerCase().includes("meds")
+    (s) => s.name === "Transport/ Mileage" || s.name.toLowerCase().includes("meds")
   );
 
   const sections = [
