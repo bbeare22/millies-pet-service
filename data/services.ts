@@ -60,7 +60,7 @@ export const SERVICES: ServiceItem[] = [
 
   // Add-ons
   {
-    name: "Transport",
+    name: "Transport/ Mileage",
     description: "Local pickup or drop-off up to 10 miles (per each way).",
     price: "$7.00 each way",
     duration: "Varies",
